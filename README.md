@@ -60,7 +60,6 @@ Do not use the information in this repository against systems, networks, or appl
 
 This repository is continuously updated as I learn new cybersecurity concepts and complete additional labs.
 
----
 
 **Cybersecurity Notes — Learn. Practice. Document.**
 
